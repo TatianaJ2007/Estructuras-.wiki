@@ -1,0 +1,2 @@
+Son estructuras muy pesadas y macizas, construidas con elementos muy gruesos, anchos y resistentes.
+* grandes presas, antiguas iglesias o puentes de piedra y grandes pilares o arcos, pirámides, acueductos, etc.
